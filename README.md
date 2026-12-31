@@ -46,3 +46,4 @@ A zero-backend, mobile-friendly, TV/projector-ready party game hub featuring **5
 ## Run Locally
 Open `index.html` in any modern browser — no `npm install`, backend, or build step required.
 *(Note: Some browsers restrict `document.cookie` on `file://` URLs; host via GitHub Pages or `python3 -m http.server` for full cookie persistence.)*
+
